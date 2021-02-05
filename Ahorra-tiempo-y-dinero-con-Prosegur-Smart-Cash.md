@@ -1,0 +1,1 @@
+[Ahorra tiempo y dinero con Prosegur Smart Cash](https://www.prosegur.es/negocios-y-pymes/soluciones-efectivo/logistica-y-gestion)
